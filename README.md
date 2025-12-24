@@ -1,4 +1,4 @@
-# Multi-Agent Orchestrator for YouTube Publication System
+# Multi-Agent Orchestrator via N8N
 
 Automated pipeline that chains Codex → Gemini → Claude Code → Review stages using n8n as the orchestrator and Claude Code hooks as the trigger mechanism.
 
